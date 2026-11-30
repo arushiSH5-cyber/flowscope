@@ -1065,7 +1065,7 @@ const SAMPLE_N8N={name:'Lead Machine (n8n demo workflow)',active:true,settings:{
   'Google Gemini Chat Model':{ai_languageModel:[[{node:'Find the email',type:'ai_languageModel',index:0}]]},'OpenRouter Chat Model':{ai_languageModel:[[{node:'Find the email',type:'ai_languageModel',index:0}]]},'OpenAI Chat Model':{ai_languageModel:[[{node:'Write cold email',type:'ai_languageModel',index:0}]]},'Send email':{ai_tool:[[{node:'Write cold email',type:'ai_tool',index:0}]]}}};
 
 /* ---------- n8n modal ---------- */
-const N8N_DEFAULT='https://flowscope.app.n8n.cloud/webhook/flowscope-scan';
+const N8N_DEFAULT=''; // live n8n hookup removed from the public demo
 const lsGet=k=>{let v='';try{v=localStorage.getItem(k)||''}catch(e){}return v||(k==='sm_n8n_url'?N8N_DEFAULT:'')},lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const REAL=[{repo:'arushiSH5-cyber/flowscope',n:'Flowscope itself',e:'🪐'}];
 function n8nModal(tab='paste'){
